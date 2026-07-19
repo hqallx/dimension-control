@@ -1,0 +1,6 @@
+{
+  "block.dimcontrol.portal_block": "Dimension Portal",
+  "dimcontrol.command.create.success": "Dimension created",
+  "dimcontrol.tp.dim_not_loaded": "Dimension not loaded",
+  "itemGroup.dimcontrol": "Dimension Control"
+}

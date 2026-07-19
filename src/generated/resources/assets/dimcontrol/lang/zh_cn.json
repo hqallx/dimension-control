@@ -1,0 +1,6 @@
+{
+  "block.dimcontrol.portal_block": "维度传送门",
+  "dimcontrol.command.create.success": "维度创建成功",
+  "dimcontrol.tp.dim_not_loaded": "维度未加载",
+  "itemGroup.dimcontrol": "维度控制"
+}
